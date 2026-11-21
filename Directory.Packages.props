@@ -22,6 +22,10 @@
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="OxyPlot.Contrib" Version="2.1.2" />
     <PackageVersion Include="OxyPlot.Contrib.Wpf" Version="2.1.2" />
+    <!--
+    Keep this versions:       2026-11:
+    <PackageVersion Include="OxyPlot.Core" Version="2.2.0" />
+    <PackageVersion Include="OxyPlot.Wpf" Version="2.2.0" />-->
     <PackageVersion Include="OxyPlot.Core" Version="2.2.0" />
     <PackageVersion Include="OxyPlot.Wpf" Version="2.2.0" />
     <PackageVersion Include="Pastel" Version="8.0.0" />
