@@ -26,8 +26,8 @@
     Keep this versions:       2026-11:
     <PackageVersion Include="OxyPlot.Core" Version="2.2.0" />
     <PackageVersion Include="OxyPlot.Wpf" Version="2.2.0" />-->
-    <PackageVersion Include="OxyPlot.Core" Version="2.2.0" />
-    <PackageVersion Include="OxyPlot.Wpf" Version="2.2.0" />
+    <PackageVersion Include="OxyPlot.Core" Version="2.2.1" />
+    <PackageVersion Include="OxyPlot.Wpf" Version="2.2.1" />
     <PackageVersion Include="Pastel" Version="8.0.0" />
     <PackageVersion Include="System.Diagnostics.EventLog" Version="11.0.1" />
     <PackageVersion Include="System.Windows.Forms.DataVisualization" Version="1.0.0-prerelease.20110.1" />
@@ -35,4 +35,3 @@
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
 </Project>
-
